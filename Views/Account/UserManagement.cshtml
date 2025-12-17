@@ -1,0 +1,10 @@
+@using TP5Identity.Models
+@model IEnumerable<ApplicationUser>
+
+
+<h1>User Management</h1>
+
+@foreach (var user in Model)
+{
+    <h4>@user.Email</h4>
+}
